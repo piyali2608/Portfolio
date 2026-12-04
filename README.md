@@ -48,4 +48,4 @@ src/
 ├── styles/
 │   └── globals.css              # Central hub for variables, cards & mix-blend layers
 ├── App.js                       # Primary layout initialization and router hub
-└── index.js                     # React DOM injection base pipeline
+└── index.js                     # React DOM injection base pipeline   .
